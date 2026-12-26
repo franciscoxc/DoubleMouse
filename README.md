@@ -10,7 +10,7 @@ Ever wondered how to be faster on your Mac? What if you had two physical mice, e
 
 ## Download
 
-- [Download DoubleMouse 1.3.0 for macOS from GitHub](https://github.com/franciscoxc/DoubleMouse/releases/download/v1.3.0/DoubleMouse-1.3.0.dmg)
+- [Download DoubleMouse 1.3.1 for macOS from GitHub](https://github.com/franciscoxc/DoubleMouse/releases/download/v1.3.1/DoubleMouse-1.3.1.dmg)
 - [Project page](https://franxc.com/doublemouse/)
 
 The app requires two pointing devices: two physical mice, or the built-in MacBook trackpad plus one external mouse. The downloadable build supports Apple Silicon and Intel Macs running macOS 13 or later.
@@ -80,7 +80,7 @@ When running from Terminal, macOS assigns the relevant privacy permissions to Te
 ## Build The DMG
 
 ```sh
-DEVELOPER_DIR=/Applications/Xcode.app/Contents/Developer scripts/package-release.sh 1.3.0
+DEVELOPER_DIR=/Applications/Xcode.app/Contents/Developer scripts/package-release.sh 1.3.1
 ```
 
 The version is required. The script uses only native macOS tools and writes the DMG plus SHA-256 checksum to `dist/`. Without signing variables it signs ad hoc, which needs no certificate but leaves the first launch behind a Gatekeeper warning.
