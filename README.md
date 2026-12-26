@@ -34,6 +34,7 @@ Updating from 1.2.1 or earlier? Those builds had a different signature, and macO
 ## Features
 
 - Truly simultaneous movement of the normal macOS cursor and the blue pointer.
+- The blue pointer is as large as the regular one. It follows the pointer size you set in System Settings, under Accessibility.
 - Left, right, and middle buttons on the blue pointer, with double clicks, and Shift, Control, Option, or Command held on the keyboard.
 - Press and hold, and drag-and-drop, with either pointer.
 - Pause Blue Pointer hands the blue mouse back to macOS when it needs what only the regular pointer has, such as hover. Resume brings the blue pointer back where the arrow is.

@@ -30,6 +30,10 @@ if arguments.contains("--selftest") {
     let edge = pointOnScreens(CGPoint(x: 2600, y: 500), screens: screens)
     check(screens.contains { $0.contains(edge) }, "a point past the far edge must land on a display, not on its border")
 
+    check(pointerScale(for: 0) == 1, "a pointer size never set in macOS must draw the normal arrow")
+    check(pointerScale(for: 2) == 2, "the blue pointer must be as large as the macOS one")
+    check(pointerScale(for: 900) == 4, "a nonsense pointer size must not cover the screen")
+
     let first = (point: CGPoint(x: 10, y: 10), time: 100.0, count: Int64(1))
     check(nextClickCount(after: nil, at: first.point, time: 100, interval: 0.5) == 1, "a first press is a single click")
     check(nextClickCount(after: first, at: CGPoint(x: 12, y: 11), time: 100.3, interval: 0.5) == 2, "a quick second press nearby is a double click")

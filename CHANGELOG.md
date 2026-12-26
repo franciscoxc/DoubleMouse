@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.3.1 - 2026-12-25
+
+- The blue pointer is as large as the regular one. It follows the pointer size set in System Settings, under Accessibility, and changes with it while DoubleMouse is open. It was always drawn at the normal size, so next to an enlarged pointer it looked small. The ring of a blue click grows in the same proportion.
+
 ## 1.3.0 - 2026-11-18
 
 - The blue pointer reaches every display when "Displays have separate Spaces" is on, which is the macOS default. macOS was moving the single overlay window onto one display and the pointer was confined to it. Thanks to Harry Lau, who found the cause and sent the fix.
