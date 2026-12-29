@@ -1,7 +1,16 @@
 # DoubleMouse
 
 <p align="center">
-  <img src="Assets/DoubleMouse.png" alt="DoubleMouse icon" width="180">
+  <a href="https://franxc.com/en/doublemouse/">
+    <picture>
+      <source media="(prefers-reduced-motion: reduce)" srcset="Assets/doublemouse-still.png">
+      <img src="Assets/doublemouse.webp" alt="Two computer mice play ball on a Mac screen, each with its own pointer.">
+    </picture>
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/franciscoxc/DoubleMouse/releases/download/v1.3.1/DoubleMouse-1.3.1.dmg"><img src="https://img.shields.io/badge/Download-DoubleMouse%201.3.1%20for%20macOS-0A84FF?style=for-the-badge" alt="Download DoubleMouse 1.3.1 for macOS"></a>
 </p>
 
 Ever wondered how to be faster on your Mac? What if you had two physical mice, each with its own pointer?
